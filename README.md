@@ -1,19 +1,44 @@
-# b11a11-client-side-AbuBokorSiddik67 -->
+# Library Management System 🚀
 
- Project_Name: Gardener.
-Live_site_Link: https://transcendent-pudding-262a19.netlify.app/
-Server-Site-Link: https://library-management-server-psi-cyan.vercel.app/
+<div>
+ <img src="https://i.ibb.co.com/fd9Tp4XD/Screenshot-from-2025-08-09-12-46-50.png">
+</div>
 
-Git_Hub_Client:https://github.com/Programming-Hero-Web-Course4/b11a11-client-side-AbuBokorSiddik67
-Git_Hub_Server:https://github.com/Programming-Hero-Web-Course4/b11a11-server-side-AbuBokorSiddik67
+### 📄 Overview
 
-Features:
-1. User log in system.
-2. Data sharing system.
-3. Data update system.
-4. Data filtering system.
-5. Beautiful interface. 
-   
-Description: This project for gardener. Here many features for library. Here student share her problem and get solution. many library are here.
+This is a full-stack web application designed to efficiently manage a library's operations. The system helps in digitizing the process of managing books, members, and book transactions. It provides a user-friendly interface for both administrators and members to interact with the library's catalog.
 
-# Library_Management
+### ✨ Core Features
+
+* **Book Management:** Administrators can add new books, edit existing book details, and remove books from the library catalog.
+* **Borrowing & Returning:** Members can borrow available books and administrators can track the status of borrowed books.
+* **Search Functionality:** Users can easily search for books by title, author, or category.
+* **User Authentication:** Secure login and registration system for both administrators and members.
+* **Responsive Design:** The application is fully responsive and accessible on various devices, from desktops to mobile phones.
+
+### 🛠️ Technologies Used
+
+* **Frontend:** React.js, Tailwind CSS
+* **Backend:** Node.js, Express.js
+* **Database:** MongoDB
+* **Deployment:** Netlify (Frontend)
+
+### 📦 Dependencies
+
+* `express`: For building the backend API.
+* `mongoose`: For MongoDB object modeling.
+* `react-router-dom`: For client-side routing.
+* `axios`: For making API requests from the frontend.
+
+### 💡 Live Project & Resources
+
+* **Live Demo:** [https://transcendent-pudding-262a19.netlify.app/](https://transcendent-pudding-262a19.netlify.app/)
+
+### ⚙️ How to Run Locally
+
+Follow these steps to set up and run the project on your local machine:
+
+**1. Clone the repository:**
+```bash
+git clone https://github.com/AbuBokorSiddik67/Library_Management.git
+cd Library_Management
